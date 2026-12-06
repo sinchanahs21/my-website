@@ -1,0 +1,16 @@
+{
+  "name": "dnswatch-server",
+  "version": "1.0.0",
+  "description": "Backend Express & DNS/Connectivity/SQLite server for DNSWatch",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch-path=src src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
+
